@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Video Player",
+    "slug": "video-player",
+    "description": "created by Shoaib Jadallah.",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#EBEBEB"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "video-player"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#f8f8f8"
+      },
+      "package": "com.shoaib_ja0allah.videoplayer"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0,
+      "useClassicUpdates": false,
+      "url": "https://u.expo.dev/f0b95145-2ac1-4025-8ad3-ca748ef0411a"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f0b95145-2ac1-4025-8ad3-ca748ef0411a"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    }
+  }
+}
